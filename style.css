@@ -8,6 +8,7 @@ html[data-theme="light"] {
     --bg: #f8faf7;
     --surface: rgb(255 255 255 / 90%);
     --surface-alt: rgb(243 247 242 / 94%);
+    --home-card-bg: rgb(199 70 49 / 14%);
     --ink: #172f25;
     --muted: #4f5e54;
     --line: rgb(35 67 48 / 20%);
@@ -30,6 +31,7 @@ html[data-theme="dark"] {
     --bg: #080a0e;
     --surface: rgb(15 18 24 / 76%);
     --surface-alt: rgb(25 29 36 / 84%);
+    --home-card-bg: rgb(255 146 121 / 16%);
     --ink: #f2f5f1;
     --muted: #b0b7b2;
     --line: rgb(255 255 255 / 15%);
@@ -266,7 +268,7 @@ h3 {
     top: 0;
     z-index: 100;
     border-bottom: 1px solid var(--line);
-    background: color-mix(in srgb, var(--bg) 78%, transparent);
+    background: var(--bg);
     backdrop-filter: blur(16px);
 }
 
@@ -942,6 +944,17 @@ h3 {
     transition: transform .2s ease, border-color .2s ease, background .2s ease;
 }
 
+.project-card__preview {
+    display: block;
+    width: calc(100% + 36px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: -18px -18px 16px;
+    border-bottom: 1px solid var(--line);
+    background: var(--surface-alt);
+    object-fit: cover;
+}
+
 .project-card:hover {
     transform: translateY(-3px);
     border-color: var(--accent);
@@ -1414,7 +1427,7 @@ h3 {
 
 .site-footer {
     border-top: 1px solid var(--line);
-    background: var(--surface);
+    background: var(--bg);
 }
 
 .footer-inner {
@@ -2522,7 +2535,7 @@ h3 {
 
 .home-explore-links {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 14px;
 }
 
@@ -2531,26 +2544,21 @@ h3 {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    min-height: 185px;
+    min-height: 215px;
     padding: 24px;
     overflow: hidden;
     border: 1px solid var(--line);
     border-radius: 12px;
-    background: var(--surface);
+    background: var(--home-card-bg);
     box-shadow: 0 12px 30px rgb(23 47 37 / 5%);
     transition: transform .2s ease, border-color .2s ease, background-color .2s ease,
         box-shadow .2s ease;
 }
 
-.home-explore-link:nth-child(-n+2) {
-    grid-column: span 3;
-    min-height: 215px;
-}
-
 .home-explore-link:hover {
     transform: translateY(-4px);
     border-color: var(--accent);
-    background: var(--surface);
+    background: var(--home-card-bg);
     box-shadow: 0 18px 40px rgb(23 47 37 / 11%);
 }
 
@@ -2606,10 +2614,6 @@ h3 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .home-explore-link:nth-child(-n+2) {
-        grid-column: auto;
-        min-height: 190px;
-    }
 }
 
 @media (max-width: 600px) {
@@ -2647,10 +2651,6 @@ h3 {
         bottom: 15px;
     }
 
-    .home-explore-link:nth-child(5) {
-        grid-column: 1 / -1;
-        min-height: 145px;
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2668,19 +2668,9 @@ h3 {
 .home-page .site-header,
 .home-page .name-marquee,
 .home-page .about-section,
-.home-page .site-footer,
-.home-page .home-explore,
-.home-page .home-explore-link,
-.home-page .home-explore-link:hover,
-.home-page .home-explore-glyph,
 .home-page .portrait-inner,
 .home-page .portrait-label {
     background: transparent;
-}
-
-.home-page .home-explore-link,
-.home-page .home-explore-link:hover {
-    box-shadow: none;
 }
 
 .home-page .portrait-label {
@@ -2689,4 +2679,168 @@ h3 {
 
 .home-page .portrait-label small {
     color: var(--muted);
+}
+
+.home-page .site-header,
+.home-page .site-footer {
+    border: 0;
+    background: var(--bg);
+}
+
+.home-page .name-marquee {
+    border-block: 0;
+}
+
+.home-page .section {
+    border-top: 0;
+}
+
+.home-page .button-quiet,
+.home-page .theme-toggle,
+.home-page .menu-toggle {
+    background: var(--home-card-bg);
+}
+
+.home-page .button-quiet {
+    border-color: var(--line);
+}
+
+.home-page .button-quiet:hover {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
+}
+
+.home-page .menu-toggle {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.home-page .project-controls {
+    border: 0;
+}
+
+.home-page .project-search {
+    background: transparent;
+}
+
+.home-page .project-card,
+.home-page .project-card:hover,
+.home-page .skills-hero,
+.home-page .skills-map,
+.home-page .skills-row,
+.home-page .skills-tool,
+.home-page .skills-outro,
+.home-page .contact-info,
+.home-page .form-panel {
+    background: transparent;
+}
+
+.home-page .project-card,
+.home-page .project-card:hover,
+.home-page .form-panel,
+.home-page .contact-info {
+    box-shadow: none;
+}
+
+.home-page .skills-hero {
+    padding: 0;
+    border: 0;
+}
+
+.home-page .skills-hero__copy h2 {
+    max-width: 720px;
+    margin: 0;
+    font-size: clamp(52px, 7.5vw, 94px);
+    line-height: .98;
+    letter-spacing: -.055em;
+}
+
+.home-page .skills-directory {
+    padding-top: clamp(48px, 6vw, 72px);
+}
+
+.home-page .skills-row {
+    padding-inline: 0;
+    border: 0;
+}
+
+.home-page .skills-map__layers li {
+    border-top: 0;
+}
+
+.home-page .skills-outro {
+    margin-top: 24px;
+    padding-inline: 0;
+    border-left: 0;
+}
+
+.home-page .achievement-list,
+.home-page .achievement {
+    border: 0;
+}
+
+.home-page .achievement {
+    padding-block: 24px;
+}
+
+.home-page .achievement-type {
+    color: var(--accent);
+}
+
+.home-page .achievement-content--text-only {
+    grid-template-columns: 1fr;
+    padding-left: 58px;
+}
+
+.home-page .contact-info {
+    min-height: 0;
+    padding: 0;
+    color: var(--ink);
+}
+
+.home-page .contact-info::after {
+    display: none;
+}
+
+.home-page .contact-info h3 {
+    max-width: 340px;
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.15;
+}
+
+.home-page .contact-info .info-kicker {
+    color: var(--accent);
+}
+
+.home-page .contact-info .info-copy,
+.home-page .contact-info .info-item small {
+    color: var(--muted);
+}
+
+.home-page .contact-info .info-item strong {
+    color: var(--ink);
+}
+
+.home-page .contact-info .info-icon {
+    border-color: var(--line);
+    color: var(--accent);
+}
+
+.home-page .contact-info .social-links a {
+    border-color: var(--line);
+    color: var(--accent);
+}
+
+.home-page .contact-info .social-links a:hover {
+    border-color: var(--accent);
+    background: var(--home-card-bg);
+}
+
+@media (max-width: 760px) {
+    .home-page .achievement-content--text-only {
+        padding-left: 0;
+    }
 }

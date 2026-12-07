@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8faf7"/>
+      <stop offset="1" stop-color="#e7eee7"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#244b3a"/>
+      <stop offset="1" stop-color="#193a2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="32" fill="url(#backdrop)"/>
+  <circle cx="1065" cy="96" r="115" fill="#c74631" fill-opacity=".08"/>
+  <circle cx="105" cy="575" r="150" fill="#43865b" fill-opacity=".09"/>
+  <rect x="34" y="34" width="1132" height="607" rx="26" fill="#fff" fill-opacity=".76" stroke="#244330" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M60 34h1080a26 26 0 0 1 26 26v63H34V60a26 26 0 0 1 26-26Z" fill="#17382c"/>
+  <circle cx="68" cy="77" r="7" fill="#ff9279"/>
+  <circle cx="92" cy="77" r="7" fill="#e9b957"/>
+  <circle cx="116" cy="77" r="7" fill="#76bd86"/>
+  <text x="154" y="84" fill="#f3f7f2" font-family="Arial, sans-serif" font-size="24" font-weight="700">CodeTwin</text>
+  <text x="1045" y="81" fill="#b9d1c2" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" text-anchor="end">CODE TRANSLATION</text>
+  <rect x="60" y="149" width="490" height="431" rx="18" fill="url(#panel)"/>
+  <rect x="650" y="149" width="490" height="431" rx="18" fill="url(#panel)"/>
+  <path d="M60 206h490" stroke="#f4fff5" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M650 206h490" stroke="#f4fff5" stroke-opacity=".14" stroke-width="2"/>
+  <circle cx="91" cy="178" r="9" fill="#377f58"/>
+  <text x="112" y="184" fill="#e9f4e9" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">PYTHON INPUT</text>
+  <circle cx="681" cy="178" r="9" fill="#e9b957"/>
+  <text x="702" y="184" fill="#e9f4e9" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">JAVASCRIPT OUTPUT</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="19">
+    <g fill="#88a998" text-anchor="end">
+      <text x="94" y="261">1</text><text x="94" y="305">2</text><text x="94" y="349">3</text><text x="94" y="393">4</text><text x="94" y="437">5</text>
+      <text x="684" y="261">1</text><text x="684" y="305">2</text><text x="684" y="349">3</text><text x="684" y="393">4</text><text x="684" y="437">5</text>
+    </g>
+    <text x="116" y="261" fill="#ff9279">def <tspan fill="#f4d57d">greet</tspan><tspan fill="#eaf3ea">(name):</tspan></text>
+    <text x="116" y="305" fill="#eaf3ea">    return <tspan fill="#a9d68d">f"Hello, {name}!"</tspan></text>
+    <text x="116" y="393" fill="#88a998"># create a greeting</text>
+    <text x="116" y="437" fill="#eaf3ea">result = <tspan fill="#f4d57d">greet</tspan><tspan>(</tspan><tspan fill="#a9d68d">"world"</tspan><tspan>)</tspan></text>
+    <text x="706" y="261" fill="#ff9279">function <tspan fill="#f4d57d">greet</tspan><tspan fill="#eaf3ea">(name) {</tspan></text>
+    <text x="706" y="305" fill="#eaf3ea">  return <tspan fill="#a9d68d">`Hello, ${name}!`</tspan><tspan>;</tspan></text>
+    <text x="706" y="349" fill="#eaf3ea">}</text>
+    <text x="706" y="437" fill="#eaf3ea">const result = <tspan fill="#f4d57d">greet</tspan><tspan>(</tspan><tspan fill="#a9d68d">"world"</tspan><tspan>);</tspan></text>
+  </g>
+  <circle cx="600" cy="364" r="35" fill="#c74631"/>
+  <path d="M585 364h28m0 0-11-11m11 11-11 11" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="60" y="598" width="1080" height="22" rx="11" fill="#dcebe0"/>
+  <circle cx="76" cy="609" r="5" fill="#43865b"/>
+  <text x="91" y="614" fill="#28543d" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">READY TO COMPARE</text>
+  <text x="1123" y="614" fill="#547260" font-family="Arial, sans-serif" font-size="13" text-anchor="end">PYTHON  →  JAVASCRIPT</text>
+</svg>

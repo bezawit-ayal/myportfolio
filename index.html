@@ -23,7 +23,7 @@
 
     <header class="site-header">
         <nav class="nav-shell wrap" aria-label="Main navigation">
-            <a class="brand" href="index.html">
+            <a class="brand" href="#home">
                 <img class="brand-photo" src="image/564A3618.JPG" alt="">
                 <span>BEZAWIT<span class="accent"></span></span>
             </a>
@@ -34,12 +34,11 @@
             </button>
 
             <ul class="nav-links" id="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="achievements.html">Achievements</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
             <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme"
@@ -142,62 +141,6 @@
             </div>
         </section>
 
-        <section class="section home-explore" aria-labelledby="home-explore-title">
-            <div class="wrap">
-                <div class="home-explore-heading">
-                    <div>
-                        <h2 id="home-explore-title">A closer look at my work.</h2>
-                    </div>
-                    <p class="home-explore-intro">
-                        Follow the work from projects and skills to milestones, moments, and ways to connect.
-                    </p>
-                </div>
-
-                <nav class="home-explore-links" aria-label="Explore portfolio pages">
-                    <a class="home-explore-link" href="projects.html">
-                        <span class="home-explore-glyph" aria-hidden="true">&lt;/&gt;</span>
-                        <h3 class="home-explore-title">Projects</h3>
-                        <p class="home-explore-description">
-                            Web applications and experiments built to solve real problems.
-                        </p>
-                        <span class="home-explore-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="home-explore-link" href="skills.html">
-                        <span class="home-explore-glyph" aria-hidden="true">✳</span>
-                        <h3 class="home-explore-title">Skills</h3>
-                        <p class="home-explore-description">
-                            The frontend, backend, and tools behind my work.
-                        </p>
-                        <span class="home-explore-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="home-explore-link" href="achievements.html">
-                        <span class="home-explore-glyph" aria-hidden="true">✦</span>
-                        <h3 class="home-explore-title">Achievements</h3>
-                        <p class="home-explore-description">
-                            Hackathons and milestones from my journey.
-                        </p>
-                        <span class="home-explore-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="home-explore-link" href="gallery.html">
-                        <span class="home-explore-glyph" aria-hidden="true">▧</span>
-                        <h3 class="home-explore-title">Gallery</h3>
-                        <p class="home-explore-description">
-                            A few moments beyond the screen.
-                        </p>
-                        <span class="home-explore-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="home-explore-link" href="contact.html">
-                        <span class="home-explore-glyph" aria-hidden="true">@</span>
-                        <h3 class="home-explore-title">Contact</h3>
-                        <p class="home-explore-description">
-                            Open to internships and thoughtful collaborations.
-                        </p>
-                        <span class="home-explore-arrow" aria-hidden="true">↗</span>
-                    </a>
-                </nav>
-            </div>
-        </section>
-
         <section class="section about-section" id="about">
             <div class="wrap">
                 <div class="section-heading reveal">
@@ -228,18 +171,456 @@
                 </div>
             </div>
         </section>
+        <section class="section home-projects" id="projects" aria-labelledby="projects-title">
+            <div class="wrap">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">A SELECTION OF MY WORK</p>
+                        <h2 id="projects-title">Projects built<br><span class="accent">to solve problems.</span></h2>
+                    </div>
+                    <p class="section-note">
+                        I learn by turning ideas into practical, responsive applications across frontend and full-stack
+                        development.
+                    </p>
+                </div>
+
+                <div class="project-controls reveal">
+                    <div class="filter-list" role="group" aria-label="Filter projects">
+                        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All
+                            work</button>
+                        <button class="filter-button" type="button" data-filter="frontend"
+                            aria-pressed="false">Frontend</button>
+                        <button class="filter-button" type="button" data-filter="fullstack"
+                            aria-pressed="false">Full stack</button>
+                        <button class="filter-button" type="button" data-filter="prototype"
+                            aria-pressed="false">Prototype</button>
+                    </div>
+                    <label class="project-search">
+                        <span class="sr-only">Search projects</span>
+                        <span aria-hidden="true">⌕</span>
+                        <input type="search" id="project-search" placeholder="Search projects">
+                    </label>
+                </div>
+                <p class="filter-result" id="filter-result" aria-live="polite"></p>
+
+                <div class="project-grid">
+                    <article class="project-card reveal" data-category="fullstack"
+                        data-search="bus reservation booking php mysql">
+                        <img src="image/ethiobus.png" alt="Screenshot of the EthioBus booking system" loading="lazy">
+                        <div class="project-card-top"><span class="project-index">01 / FULL STACK</span><span
+                                class="project-type">BOOKING PLATFORM</span></div>
+                        <h3>Bus Reservation System</h3>
+                        <p>A booking application for finding trips, reserving seats, and managing bus bookings.</p>
+                        <div class="project-footer">
+                            <div class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+                            <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                                rel="noreferrer">Browse on GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="fullstack"
+                        data-search="online voting election php mysql">
+                        <img src="image/onlinevoting.png" alt="Screenshot of the online voting system" loading="lazy">
+                        <div class="project-card-top"><span class="project-index">02 / FULL STACK</span><span
+                                class="project-type">VOTING PLATFORM</span></div>
+                        <h3>Online Voting System</h3>
+                        <p>A voting system with voter accounts, candidate management, election controls, and results.</p>
+                        <div class="project-footer">
+                            <div class="chips"><span>PHP</span><span>MySQL</span><span>CSS</span></div>
+                            <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                                rel="noreferrer">Browse on GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="frontend"
+                        data-search="moviehub movie discovery react vite tmdb">
+                        <img src="image/moviehub.png" alt="Screenshot of MovieHub" loading="lazy">
+                        <div class="project-card-top"><span class="project-index">03 / FRONTEND</span><span
+                                class="project-type">MOVIE DISCOVERY</span></div>
+                        <h3>MovieHub</h3>
+                        <p>A movie discovery site for searching films, exploring details, and saving a watchlist.</p>
+                        <div class="project-footer">
+                            <div class="chips"><span>React</span><span>Vite</span><span>TMDB API</span></div>
+                            <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                                rel="noreferrer">Browse on GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="frontend"
+                        data-search="fintrack finance tracker etb">
+                        <img src="image/fintrack.png" alt="Screenshot of FinTrack" loading="lazy">
+                        <div class="project-card-top"><span class="project-index">04 / FRONTEND</span><span
+                                class="project-type">PERSONAL FINANCE</span></div>
+                        <h3>FinTrack</h3>
+                        <p>A personal finance tracker for recording transactions and reviewing spending in ETB.</p>
+                        <div class="project-footer">
+                            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                                rel="noreferrer">Browse on GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="frontend"
+                        data-search="studyflow study planner calendar focus timer">
+                        <img src="image/studyflow.png" alt="Screenshot of StudyFlow" loading="lazy">
+                        <div class="project-card-top"><span class="project-index">05 / FRONTEND</span><span
+                                class="project-type">STUDENT PRODUCTIVITY</span></div>
+                        <h3>StudyFlow</h3>
+                        <p>A student planner combining a calendar, focus timer, study sessions, and progress tracking.</p>
+                        <div class="project-footer">
+                            <div class="chips"><span>React</span><span>CSS</span><span>Local storage</span></div>
+                            <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                                rel="noreferrer">Browse on GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="prototype"
+                        data-search="codetwin python javascript fastapi code migration">
+                        <img class="project-card__preview" src="image/codetwin.svg"
+                            alt="CodeTwin preview showing Python code translated into JavaScript" loading="lazy">
+                        <div class="project-card-top"><span class="project-index">06 / PROTOTYPE</span><span
+                                class="project-type">DEVELOPER TOOL</span></div>
+                        <h3>CodeTwin</h3>
+                        <p>A code migration assistant prototype for translating small Python functions to JavaScript
+                            and comparing results.</p>
+                        <div class="project-footer">
+                            <div class="chips"><span>FastAPI</span><span>Python</span><span>JavaScript</span></div>
+                            <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                                rel="noreferrer">Browse on GitHub ↗</a>
+                        </div>
+                    </article>
+                </div>
+                <p class="empty-state" id="empty-state" hidden>No projects match your search. Try another word or filter.
+                </p>
+            </div>
+        </section>
+
+        <section class="section skills-editorial home-skills" id="skills" aria-labelledby="skills-directory-title">
+            <div class="wrap">
+                <div class="skills-directory">
+                    <div class="skills-directory__heading">
+                        <div>
+                            <p class="skills-kicker"><span></span> SOFTWARE ENGINEERING · FULL-STACK DEVELOPMENT</p>
+                            <h2 id="skills-directory-title">From first line<br>to <em>full stack.</em></h2>
+                            <p class="skills-hero__intro">
+                                I’m Bezawit Ayal, a Software Engineering student who enjoys building useful,
+                                thoughtful web experiences—from the interface people use to the data behind it.
+                            </p>
+                        </div>
+                        <p class="skills-directory__aside">LEARNING THROUGH PRACTICE</p>
+                    </div>
+
+                    <div class="skills-groups">
+                    <article class="skills-row" aria-labelledby="frontend-title">
+                        <p class="skills-row__number">01</p>
+                        <div class="skills-row__description">
+                            <h3 id="frontend-title">Frontend</h3>
+                            <p>Responsive, interactive experiences designed around the people using them.</p>
+                        </div>
+                        <ul class="skills-list" aria-label="Frontend skills">
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">HTML</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">CSS</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                                        alt="" loading="lazy"></span><span
+                                    class="skills-tool__name">JavaScript</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">React</span></li>
+                            <li class="skills-tool">
+                                <span class="skills-tool__logo">
+                                    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                        <rect x="4" y="7" width="27" height="22" rx="2"></rect>
+                                        <path d="M11 40h13M17.5 29v11M36 13v25m-5-5 5 5 5-5"></path>
+                                    </svg>
+                                </span><span class="skills-tool__name">Responsive design</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="skills-row" aria-labelledby="backend-title">
+                        <p class="skills-row__number">02</p>
+                        <div class="skills-row__description">
+                            <h3 id="backend-title">Backend</h3>
+                            <p>Application logic and the connections that bring an interface to life.</p>
+                        </div>
+                        <ul class="skills-list" aria-label="Backend skills">
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">Node.js</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">Express</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">PHP</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">Python</span></li>
+                            <li class="skills-tool">
+                                <span class="skills-tool__logo">
+                                    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                        <path d="M17 14 8 24l9 10M31 14l9 10-9 10M27 10l-6 28"></path>
+                                    </svg>
+                                </span><span class="skills-tool__name">REST APIs</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="skills-row" aria-labelledby="databases-title">
+                        <p class="skills-row__number">03</p>
+                        <div class="skills-row__description">
+                            <h3 id="databases-title">Databases</h3>
+                            <p>Organizing application information so it can be stored and put to work.</p>
+                        </div>
+                        <ul class="skills-list" aria-label="Database skills">
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">MySQL</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">MongoDB</span></li>
+                        </ul>
+                    </article>
+
+                    <article class="skills-row" aria-labelledby="collaboration-title">
+                        <p class="skills-row__number">04</p>
+                        <div class="skills-row__description">
+                            <h3 id="collaboration-title">Tools &amp; collaboration</h3>
+                            <p>Working through problems, sharing progress, and improving ideas together.</p>
+                        </div>
+                        <ul class="skills-list" aria-label="Tools and collaboration skills">
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">Git</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">GitHub</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">Figma</span></li>
+                            <li class="skills-tool"><span class="skills-tool__logo"><img
+                                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+                                        alt="" loading="lazy"></span><span class="skills-tool__name">Docker</span></li>
+                            <li class="skills-tool">
+                                <span class="skills-tool__logo">
+                                    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                        <path d="M17 18v-3a7 7 0 0 1 14 0v3M14 19h20v12a9 9 0 0 1-18 0V19ZM11 23H7m4 8H7m30-8h4m-4 8h4M20 27h.01M28 27h.01M20 34h8M24 8V5"></path>
+                                    </svg>
+                                </span><span class="skills-tool__name">Debugging</span>
+                            </li>
+                            <li class="skills-tool">
+                                <span class="skills-tool__logo">
+                                    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                        <circle cx="17" cy="16" r="5"></circle>
+                                        <circle cx="32" cy="18" r="4"></circle>
+                                        <path d="M7 37a10 10 0 0 1 20 0m1-8a8 8 0 0 1 13 6"></path>
+                                    </svg>
+                                </span><span class="skills-tool__name">Teamwork</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+                </div>
+
+                <div class="skills-outro" aria-label="Next steps">
+                    <p>Good work comes from staying curious and putting what I learn into practice.</p>
+                    <a href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+        <section class="section home-achievements" id="achievements" aria-labelledby="achievements-title">
+            <div class="wrap">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">HACKATHONS &amp; LEARNING</p>
+                        <h2 id="achievements-title">Progress made<br><span class="accent">through experience.</span>
+                        </h2>
+                    </div>
+                    <p class="section-note">
+                        Each event and learning program has helped me grow as a developer, collaborator, and problem
+                        solver.
+                    </p>
+                </div>
+
+                <div class="achievement-list">
+                    <article class="achievement reveal">
+                        <div class="achievement-heading">
+                            <span class="achievement-number">01</span>
+                            <div>
+                                <p class="achievement-type">HACKATHON · BAHIR DAR</p>
+                                <h2>OpenAI DevDay Community Hackathon</h2>
+                            </div>
+                        </div>
+                        <div class="achievement-content">
+                            <img src="image/codex.jpg" alt="OpenAI DevDay Community Hackathon certificate"
+                                loading="lazy">
+                            <div>
+                                <p>Collaborated with a team to build and present a solution at the Bahir Dar community
+                                    hackathon.</p>
+                                <p class="result">Achieved 2nd place</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="achievement reveal">
+                        <div class="achievement-heading">
+                            <span class="achievement-number">02</span>
+                            <div>
+                                <p class="achievement-type">HACKATHON EXPERIENCE</p>
+                                <h2>Wise Coders Hackathon</h2>
+                            </div>
+                        </div>
+                        <div class="achievement-content">
+                            <img src="image/wisecoder.jpg" alt="Wise Coders Hackathon certificate" loading="lazy">
+                            <div>
+                                <p>Worked with other participants, practiced turning an idea into a prototype, and
+                                    learned to collaborate under time pressure.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="achievement reveal">
+                        <div class="achievement-heading">
+                            <span class="achievement-number">03</span>
+                            <div>
+                                <p class="achievement-type">HEALTH TECHNOLOGY</p>
+                                <h2>AI for Health Hackathon</h2>
+                            </div>
+                        </div>
+                        <div class="achievement-content achievement-content--text-only">
+                            <div>
+                                <p>Joined a team to explore how technology and AI could address practical healthcare
+                                    challenges.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="achievement reveal">
+                        <div class="achievement-heading">
+                            <span class="achievement-number">04</span>
+                            <div>
+                                <p class="achievement-type">FRONTEND LEARNING</p>
+                                <h2>iShub Front-End Summer Boot Camp</h2>
+                            </div>
+                        </div>
+                        <div class="achievement-content">
+                            <img src="image/ishub.jpg" alt="iShub Front-End Summer Boot Camp certificate"
+                                loading="lazy">
+                            <div>
+                                <p>Strengthened my frontend development skills through guided learning and practical
+                                    work.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section home-contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">LET’S CONNECT</p>
+                        <h2 id="contact-title">Good things start<br><span class="accent">with a conversation.</span>
+                        </h2>
+                    </div>
+                    <p class="section-note">
+                        Have an internship opportunity, project idea, or collaboration in mind? I’d be glad to hear from
+                        you.
+                    </p>
+                </div>
+
+                <div class="contact-layout" aria-label="Contact information and message form">
+                    <div class="contact-info">
+                        <div>
+                            <p class="info-kicker">GET IN TOUCH</p>
+                            <h3>Let’s make something useful.</h3>
+                            <p class="info-copy">
+                                I’m a Software Engineering student and full-stack developer open to internships and
+                                collaborative projects.
+                            </p>
+                            <div class="info-detail">
+                                <div class="info-item">
+                                    <span class="info-icon" aria-hidden="true">⌖</span>
+                                    <div><small>BASED IN</small><strong>Bahir Dar, Ethiopia</strong></div>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-icon" aria-hidden="true">✳</span>
+                                    <div><small>OPEN TO</small><strong>Internships &amp; collaboration</strong></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/bezawit-ayal-990608373/" target="_blank"
+                                rel="noopener noreferrer" aria-label="LinkedIn profile">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.78C.8 0 0 .77 0 1.73v20.54C0 23.23.8 24 1.78 24h20.44c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+                                </svg>
+                                LinkedIn
+                            </a>
+                            <a href="https://github.com/bezawit-ayal" target="_blank" rel="noopener noreferrer"
+                                aria-label="GitHub profile">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        d="M12 .5A11.5 11.5 0 0 0 8.36 22.9c.58.11.79-.25.79-.56v-2.16c-3.22.7-3.9-1.36-3.9-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.72 1.27 3.39.97.1-.75.4-1.27.73-1.56-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.47.12-3.06 0 0 .98-.31 3.16 1.19a10.98 10.98 0 0 1 5.76 0c2.19-1.5 3.17-1.19 3.17-1.19.63 1.59.23 2.76.11 3.06.75.81 1.2 1.84 1.2 3.11 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.06.79 2.14v3.18c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z" />
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="form-panel" id="contact-form">
+                        <div class="form-heading">
+                            <p>YOUR MESSAGE</p>
+                            <h2>Tell me about it.</h2>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="contact-name">Your name</label>
+                                <input id="contact-name" name="name" type="text" autocomplete="name"
+                                    placeholder="Your name" required>
+                            </div>
+                            <div class="field">
+                                <label for="contact-email">Your email</label>
+                                <input id="contact-email" name="email" type="email" autocomplete="email"
+                                    placeholder="you@example.com" required>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="contact-subject">Subject</label>
+                            <input id="contact-subject" name="subject" type="text"
+                                placeholder="Internship, project, or collaboration" required>
+                        </div>
+                        <div class="field">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="5"
+                                placeholder="Write your message..." required></textarea>
+                        </div>
+                        <button class="send-button" type="submit">Send message</button>
+                        <p class="form-note" id="form-note" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
         <div class="wrap footer-inner">
-            <a class="brand footer-brand" href="index.html">
+            <a class="brand footer-brand" href="#home">
                 <img class="brand-photo" src="image/564A3618.JPG" alt="">
                 <span>BEZAWIT<span class="accent">.</span></span>
             </a>
             <p>Software Engineering student &amp; full-stack developer.</p>
             <div class="footer-right">
                 <span>&copy; <span id="current-year"></span></span>
-                <a href="#main">Back to top &uarr;</a>
+                <a href="#home">Back to top &uarr;</a>
             </div>
         </div>
 >>>>>>> e9bb185 (updated)
