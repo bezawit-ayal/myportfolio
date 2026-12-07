@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Projects by Bezawit Ayal, Software Engineering student and frontend developer.">
+    <title>Projects | Bezawit Ayal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <style>
+        .page-intro {
+            padding: 76px 0 44px;
+            max-width: 720px;
+        }
+
+        .page-intro h1 {
+            margin: 14px 0;
+        }
+
+        .page-intro p:last-child {
+            color: var(--muted);
+            max-width: 620px;
+        }
+
+        .projects-page {
+            padding-bottom: 90px;
+        }
+
+        .project-card {
+            min-height: 270px;
+        }
+
+        .project-status {
+            color: #438a5b;
+        }
+
+        @media (max-width: 700px) {
+            .page-intro {
+                padding-top: 48px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="nav-shell wrap" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <img class="brand-photo" src="image/564A3618.JPG" alt="">
+                <span>BEZAWIT<span class="accent"></span></span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation"
+                aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme"
+                title="Toggle theme">
+                <span aria-hidden="true">&#9788;</span>
+            </button>
+        </nav>
+    </header>
+    <main id="main" class="projects-page wrap">
+        <div class="page-intro reveal">
+            <p class="eyebrow">A SELECTION OF MY WORK</p>
+            <h1>Projects built<br><span class="accent">to solve problems.</span></h1>
+            <p>I learn by turning ideas into practical, responsive applications. These projects reflect the skills
+                I’m
+                building across frontend and full-stack development.</p>
+        </div>
+
+        <div class="project-controls reveal">
+            <div class="filter-list" role="group" aria-label="Filter projects">
+                <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All
+                    work</button>
+                <button class="filter-button" type="button" data-filter="frontend"
+                    aria-pressed="false">Frontend</button>
+                <button class="filter-button" type="button" data-filter="fullstack" aria-pressed="false">Full
+                    stack</button>
+                <button class="filter-button" type="button" data-filter="prototype"
+                    aria-pressed="false">Prototype</button>
+            </div>
+            <label class="project-search">
+                <span class="sr-only">Search projects</span>
+                <span aria-hidden="true">⌕</span>
+                <input type="search" id="project-search" placeholder="Search projects">
+            </label>
+        </div>
+
+        <p class="filter-result" id="filter-result" aria-live="polite"></p>
+
+        <div class="project-grid">
+            <article class="project-card reveal" data-category="fullstack"
+                data-search="bus reservation booking php mysql">
+                <img src="image/ethiobus.png" alt="Screenshot of the EthioBus booking system" loading="lazy">
+                <div class="project-card-top"><span class="project-index">01 / FULL STACK</span><span
+                        class="project-type">BOOKING PLATFORM</span></div>
+                <h3>Bus Reservation System</h3>
+                <p>A booking application for finding trips, reserving seats, and managing bus bookings.</p>
+                <div class="project-footer">
+                    <div class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+                    <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                        rel="noreferrer">Browse on GitHub ↗</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal" data-category="fullstack"
+                data-search="online voting election php mysql">
+                <img src="image/onlinevoting.png" alt="Screenshot of the online voting system" loading="lazy">
+                <div class="project-card-top"><span class="project-index">02 / FULL STACK</span><span
+                        class="project-type">VOTING PLATFORM</span></div>
+                <h3>Online Voting System</h3>
+                <p>A voting system with voter accounts, candidate management, election controls, and results.</p>
+                <div class="project-footer">
+                    <div class="chips"><span>PHP</span><span>MySQL</span><span>CSS</span></div>
+                    <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                        rel="noreferrer">Browse on GitHub ↗</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal" data-category="frontend"
+                data-search="moviehub movie discovery react vite tmdb">
+                <img src="image/moviehub.png" alt="Screenshot of MovieHub" loading="lazy">
+                <div class="project-card-top"><span class="project-index">03 / FRONTEND</span><span
+                        class="project-type">MOVIE DISCOVERY</span></div>
+                <h3>MovieHub</h3>
+                <p>A movie discovery site for searching films, exploring details, and saving a watchlist.</p>
+                <div class="project-footer">
+                    <div class="chips"><span>React</span><span>Vite</span><span>TMDB API</span></div>
+                    <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                        rel="noreferrer">Browse on GitHub ↗</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal" data-category="frontend" data-search="fintrack finance tracker etb">
+                <img src="image/fintrack.png" alt="Screenshot of FinTrack" loading="lazy">
+                <div class="project-card-top"><span class="project-index">04 / FRONTEND</span><span
+                        class="project-type">PERSONAL FINANCE</span></div>
+                <h3>FinTrack</h3>
+                <p>A personal finance tracker for recording transactions and reviewing spending in ETB.</p>
+                <div class="project-footer">
+                    <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                        rel="noreferrer">Browse on GitHub ↗</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal" data-category="frontend"
+                data-search="studyflow study planner calendar focus timer">
+                <img src="image/studyflow.png" alt="Screenshot of StudyFlow" loading="lazy">
+                <div class="project-card-top"><span class="project-index">05 / FRONTEND</span><span
+                        class="project-type">STUDENT PRODUCTIVITY</span></div>
+                <h3>StudyFlow</h3>
+                <p>A student planner combining a calendar, focus timer, study sessions, and progress tracking.</p>
+                <div class="project-footer">
+                    <div class="chips"><span>React</span><span>CSS</span><span>Local storage</span></div>
+                    <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                        rel="noreferrer">Browse on GitHub ↗</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal" data-category="prototype"
+                data-search="codetwin python javascript fastapi code migration">
+                <img src="image/codetwin.png" alt="Screenshot of CodeTwin" loading="lazy">
+                <div class="project-card-top"><span class="project-index">06 / PROTOTYPE</span><span
+                        class="project-type">DEVELOPER TOOL</span></div>
+                <h3>CodeTwin</h3>
+                <p>A code migration assistant prototype for translating small Python functions to JavaScript and
+                    comparing results.</p>
+                <div class="project-footer">
+                    <div class="chips"><span>FastAPI</span><span>Python</span><span>JavaScript</span></div>
+                    <a class="project-link" href="https://github.com/bezawit-ayal" target="_blank"
+                        rel="noreferrer">Browse on GitHub ↗</a>
+                </div>
+            </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>No projects match your search. Try another word or filter.
+        </p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand footer-brand" href="index.html">
+                <img class="brand-photo" src="image/564A3618.JPG" alt="">
+                <span>BEZAWIT<span class="accent">.</span></span>
+            </a>
+            <p>Software Engineering student &amp; full-stack developer.</p>
+            <div class="footer-right">
+                <span>&copy; <span id="current-year"></span></span>
+                <a href="#main">Back to top &uarr;</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

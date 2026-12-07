@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Hackathons, learning experiences, and achievements of Bezawit Ayal.">
+    <title>Achievements | Bezawit Ayal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <style>
+        .page-intro {
+            padding: 76px 0 44px;
+            max-width: 720px;
+        }
+
+        .page-intro h1 {
+            margin: 14px 0;
+        }
+
+        .page-intro p:last-child {
+            color: var(--muted);
+            max-width: 620px;
+        }
+
+        .achievements-page {
+            padding-bottom: 90px;
+        }
+
+        .achievement-list {
+            border-top: 1px solid var(--line);
+        }
+
+        .achievement {
+            display: grid;
+            grid-template-columns: 54px 190px 1fr;
+            gap: 22px;
+            padding: 28px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .achievement-number {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--accent);
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        .achievement-type {
+            color: #438a5b;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .achievement h2 {
+            margin: 0 0 8px;
+            font-size: 25px;
+        }
+
+        .achievement p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .achievement .result {
+            margin-top: 10px;
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        @media (max-width: 700px) {
+            .page-intro {
+                padding-top: 48px;
+            }
+
+            .achievement {
+                grid-template-columns: 42px 1fr;
+                gap: 12px;
+            }
+
+            .achievement-number {
+                grid-row: span 2;
+            }
+
+            .achievement-type {
+                grid-column: 2;
+            }
+
+            .achievement>div:last-child {
+                grid-column: 2;
+            }
+        }
+
+        .achievement {
+            display: block;
+            padding: 28px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .achievement-heading {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        .achievement-number {
+            width: 42px;
+            height: 42px;
+            flex: 0 0 42px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--accent);
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        .achievement-type {
+            margin: 0 0 5px;
+            color: #438a5b;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .achievement h2 {
+            margin: 0;
+            font-size: clamp(20px, 3vw, 26px);
+        }
+
+        .achievement-content {
+            display: grid;
+            grid-template-columns: minmax(220px, 0.8fr) 1.2fr;
+            align-items: center;
+            gap: 26px;
+            padding-left: 58px;
+        }
+
+        .achievement-content img {
+            width: 100%;
+            aspect-ratio: 1.42;
+            object-fit: contain;
+            padding: 10px;
+            background: #fff;
+            border: 1px solid var(--line);
+        }
+
+        .achievement-content p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .achievement-content .result {
+            margin-top: 12px;
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        @media (max-width: 700px) {
+            .achievement-content {
+                grid-template-columns: 1fr;
+                gap: 14px;
+                padding-left: 0;
+            }
+
+            .achievement-content img {
+                max-width: 420px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="nav-shell wrap" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <img class="brand-photo" src="image/564A3618.JPG" alt="">
+                <span>BEZAWIT<span class="accent"></span></span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation"
+                aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme"
+                title="Toggle theme">
+                <span aria-hidden="true">&#9788;</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main" class="achievements-page wrap">
+        <div class="page-intro reveal">
+            <p class="eyebrow">HACKATHONS &amp; LEARNING</p>
+            <h1>Progress made<br><span class="accent">through experience.</span></h1>
+            <p>Each event and learning program has helped me grow as a developer, collaborator, and problem solver.</p>
+        </div>
+        <div class="achievement-list">
+            <article class="achievement reveal">
+                <div class="achievement-heading">
+                    <span class="achievement-number">01</span>
+                    <div>
+                        <p class="achievement-type">HACKATHON · BAHIR DAR</p>
+                        <h2>OpenAI DevDay Community Hackathon</h2>
+                    </div>
+                </div>
+                <div class="achievement-content">
+                    <img src="image/codex.jpg" alt="OpenAI DevDay Community Hackathon certificate">
+                    <div>
+                        <p>Collaborated with a team to build and present a solution at the Bahir Dar community
+                            hackathon.</p>
+                        <p class="result">Achieved 2nd place</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="achievement reveal">
+                <div class="achievement-heading">
+                    <span class="achievement-number">02</span>
+                    <div>
+                        <p class="achievement-type">HACKATHON EXPERIENCE</p>
+                        <h2>Wise Coders Hackathon</h2>
+                    </div>
+                </div>
+                <div class="achievement-content">
+                    <img src="image/wisecoder.jpg" alt="Wise Coders Hackathon certificate">
+                    <div>
+                        <p>Worked with other participants, practiced turning an idea into a prototype, and learned to
+                            collaborate under time pressure.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="achievement reveal">
+                <div class="achievement-heading">
+                    <span class="achievement-number">03</span>
+                    <div>
+                        <p class="achievement-type">HEALTH TECHNOLOGY</p>
+                        <h2>AI for Health Hackathon</h2>
+                    </div>
+                </div>
+                <div class="achievement-content">
+                    <img src="image/ai-for-health-certificate.jpg" alt="AI for Health Hackathon certificate">
+                    <div>
+                        <p>Joined a team to explore how technology and AI could address practical healthcare challenges.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="achievement reveal">
+                <div class="achievement-heading">
+                    <span class="achievement-number">04</span>
+                    <div>
+                        <p class="achievement-type">FRONTEND LEARNING</p>
+                        <h2>iShub Front-End Summer Boot Camp</h2>
+                    </div>
+                </div>
+                <div class="achievement-content">
+                    <img src="image/ishub.jpg" alt="iShub Front-End Summer Boot Camp certificate">
+                    <div>
+                        <p>Strengthened my frontend development skills through guided learning and practical work.</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand footer-brand" href="index.html">
+                <img class="brand-photo" src="image/564A3618.JPG" alt="">
+                <span>BEZAWIT<span class="accent">.</span></span>
+            </a>
+            <p>Software Engineering student &amp; full-stack developer.</p>
+            <div class="footer-right">
+                <span>&copy; <span id="current-year"></span></span>
+                <a href="#main">Back to top &uarr;</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
