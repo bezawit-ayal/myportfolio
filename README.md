@@ -53,12 +53,15 @@ A web-based bus reservation system that allows users to view available buses, ma
 
 **Technologies:** PHP, MySQL, HTML, CSS, JavaScript
 
-### FinTrack
+### ForCare
 
-A personal finance tracker for managing income and expenses, with filtering, analytics, categories, and local data storage.
+[View the ForCare project on GitHub](https://github.com/bezawit-ayal/forcare)
 
-**Technologies:** HTML, CSS, JavaScript, LocalStorage
+### EthioOpenData
 
+A centralized Ethiopian data platform for discovering, visualizing, and accessing datasets through search and API integrations.
+
+[View EthioOpenData on GitHub](https://github.com/bezawit-ayal/EthioOpenData)
 ## Skills
 
 ### Frontend

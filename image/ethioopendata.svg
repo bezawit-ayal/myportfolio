@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4f7f1"/>
+      <stop offset="1" stop-color="#e4eee7"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#58a878"/>
+      <stop offset="1" stop-color="#b9dcc3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="32" fill="url(#background)"/>
+  <circle cx="1095" cy="82" r="135" fill="#e1a34b" fill-opacity=".12"/>
+  <circle cx="82" cy="600" r="165" fill="#4a9168" fill-opacity=".09"/>
+  <rect x="34" y="34" width="1132" height="607" rx="25" fill="#fff" stroke="#d8e3da" stroke-width="2"/>
+  <path d="M59 34h1082a25 25 0 0 1 25 25v54H34V59a25 25 0 0 1 25-25Z" fill="#153d32"/>
+  <circle cx="69" cy="70" r="7" fill="#f07a5a"/>
+  <circle cx="93" cy="70" r="7" fill="#edbd57"/>
+  <circle cx="117" cy="70" r="7" fill="#76bd86"/>
+  <text x="155" y="78" fill="#f5faf5" font-family="Arial, sans-serif" font-size="24" font-weight="700">EthioOpenData</text>
+  <text x="1129" y="76" fill="#c6ddce" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" text-anchor="end">DATA FOR EVERYONE</text>
+
+  <text x="72" y="151" fill="#183d32" font-family="Arial, sans-serif" font-size="31" font-weight="700">Explore Ethiopia's open data</text>
+  <text x="72" y="180" fill="#6a7d71" font-family="Arial, sans-serif" font-size="16">Find datasets, insights, and resources in one place.</text>
+  <rect x="72" y="201" width="1056" height="55" rx="12" fill="#f7faf7" stroke="#dce7de" stroke-width="2"/>
+  <circle cx="101" cy="227" r="10" stroke="#658271" stroke-width="3"/>
+  <path d="m109 235 9 9" stroke="#658271" stroke-linecap="round" stroke-width="3"/>
+  <text x="137" y="233" fill="#88988d" font-family="Arial, sans-serif" font-size="17">Search datasets, topics, or regions</text>
+  <rect x="982" y="209" width="132" height="39" rx="8" fill="#28744d"/>
+  <text x="1048" y="234" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Search</text>
+
+  <text x="72" y="300" fill="#244537" font-family="Arial, sans-serif" font-size="17" font-weight="700">Browse by topic</text>
+  <g>
+    <rect x="72" y="319" width="326" height="112" rx="14" fill="#f7faf7" stroke="#e1e9e2"/>
+    <circle cx="116" cy="375" r="25" fill="#e3f0e5"/>
+    <path d="M116 387v-24m0 8c-8 0-13-5-13-12 8 0 13 5 13 12Zm0 5c8 0 13-5 13-12-8 0-13 5-13 12Z" stroke="#397a50" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <text x="156" y="371" fill="#26483a" font-family="Arial, sans-serif" font-size="18" font-weight="700">Agriculture</text>
+    <text x="156" y="396" fill="#78877d" font-family="Arial, sans-serif" font-size="14">Crops, land, and food systems</text>
+
+    <rect x="418" y="319" width="326" height="112" rx="14" fill="#f7faf7" stroke="#e1e9e2"/>
+    <circle cx="462" cy="375" r="25" fill="#fff0df"/>
+    <path d="M462 359v32m-16-16h32m-27-11 22 22m0-22-22 22" stroke="#bd7732" stroke-linecap="round" stroke-width="2.5"/>
+    <text x="502" y="371" fill="#26483a" font-family="Arial, sans-serif" font-size="18" font-weight="700">Health</text>
+    <text x="502" y="396" fill="#78877d" font-family="Arial, sans-serif" font-size="14">Public health and wellbeing</text>
+
+    <rect x="764" y="319" width="364" height="112" rx="14" fill="#f7faf7" stroke="#e1e9e2"/>
+    <circle cx="808" cy="375" r="25" fill="#e5edf8"/>
+    <path d="M793 387h30m-25 0v-19h20v19m-15-19v-7h10v7m-7 7h4m-4 6h4" stroke="#496a9a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <text x="848" y="371" fill="#26483a" font-family="Arial, sans-serif" font-size="18" font-weight="700">Education</text>
+    <text x="848" y="396" fill="#78877d" font-family="Arial, sans-serif" font-size="14">Learning and institutions</text>
+  </g>
+
+  <rect x="72" y="451" width="1056" height="153" rx="14" fill="#f7faf7" stroke="#e1e9e2"/>
+  <text x="98" y="485" fill="#26483a" font-family="Arial, sans-serif" font-size="17" font-weight="700">Discover data by category</text>
+  <text x="1102" y="485" fill="#718276" font-family="Arial, sans-serif" font-size="13" text-anchor="end">DATA EXPLORER</text>
+  <path d="M99 559h1002" stroke="#dce5dd" stroke-width="2"/>
+  <path d="M99 526h1002M99 493h1002" stroke="#e8eee9" stroke-dasharray="5 8"/>
+  <rect x="151" y="526" width="47" height="33" rx="6" fill="url(#chart)"/>
+  <rect x="225" y="505" width="47" height="54" rx="6" fill="url(#chart)"/>
+  <rect x="299" y="514" width="47" height="45" rx="6" fill="url(#chart)"/>
+  <rect x="373" y="491" width="47" height="68" rx="6" fill="url(#chart)"/>
+  <rect x="447" y="520" width="47" height="39" rx="6" fill="url(#chart)"/>
+  <rect x="521" y="500" width="47" height="59" rx="6" fill="url(#chart)"/>
+  <rect x="595" y="510" width="47" height="49" rx="6" fill="url(#chart)"/>
+  <rect x="669" y="485" width="47" height="74" rx="6" fill="url(#chart)"/>
+  <rect x="743" y="517" width="47" height="42" rx="6" fill="url(#chart)"/>
+  <rect x="817" y="496" width="47" height="63" rx="6" fill="url(#chart)"/>
+  <rect x="891" y="508" width="47" height="51" rx="6" fill="url(#chart)"/>
+  <rect x="965" y="489" width="47" height="70" rx="6" fill="url(#chart)"/>
+  <text x="600" y="586" fill="#718276" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Open datasets · Search · Insights</text>
+</svg>
